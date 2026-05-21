@@ -1,0 +1,78 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #050816;
+  overflow: hidden;
+}
+
+/* Background Glow */
+body::before{
+  content: '';
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: #00f7ff;
+  filter: blur(150px);
+  opacity: 0.2;
+}
+
+/* Login Box */
+.login-box{
+  position: relative;
+  width: 350px;
+  padding: 40px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  text-align: center;
+  box-shadow: 0 0 30px rgba(0,247,255,0.2);
+}
+
+/* Heading */
+.login-box h1{
+  color: #00f7ff;
+  margin-bottom: 30px;
+  letter-spacing: 2px;
+}
+
+/* Inputs */
+.login-box input{
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.1);
+  color: white;
+}
+
+/* Button */
+.login-box button{
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 10px;
+  background: #00f7ff;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Hover Effect */
+.login-box button:hover{
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #00f7ff;
+}
